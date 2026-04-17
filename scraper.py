@@ -21,7 +21,7 @@ EPUB_TITLE = "Translated Webnovel"
 EPUB_AUTHOR = "Unknown"
 
 # === Azure Translator Config ===
-AZURE_TRANSLATOR_KEY = "REMOVED"
+AZURE_TRANSLATOR_KEY = os.getenv("AZURE_TRANSLATOR_KEY")
 AZURE_TRANSLATOR_ENDPOINT = "https://api.cognitive.microsofttranslator.com"
 AZURE_REGION = "eastus"
 
