@@ -1,0 +1,17 @@
+# Python virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS stuff
+.DS_Store
+
+# Large generated files (optional but recommended)
+*.zip
+*.epub
+
+mobile_html/
+raw_chunks/
